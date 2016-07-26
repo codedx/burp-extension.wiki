@@ -1,3 +1,20 @@
+##Code Dx Burp Extension 1.0.1 `Released 7/26/2016`
+
+What's different since v1.0.0
+
+### Additions
+
+- Added an error message if the server returns a non-200 response code when updating the project list.
+
+### Changes
+
+- Mentioned using the correct port as a solution in the update project list error message.
+
+### Fixes
+
+- Unregister the tab change listener when the extension is unloaded.
+- Fixed an issue where manually updating the project list would reset the selection to the initial value.
+
 ##Code Dx Burp Extension 1.0.0 `Released 7/19/2016`
 
 Initial release
