@@ -1,4 +1,4 @@
-##Code Dx Burp Extension 1.0.1 `Released 7/26/2016`
+##Code Dx Burp Extension 1.0.1 `Not yet released`
 
 What's different since v1.0.0
 
