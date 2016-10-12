@@ -1,3 +1,11 @@
+## Code Dx Burp Extension 1.0.2 `10/12/2016`
+
+What's different since v1.0.1
+
+### Changes
+
+- Added more details when a communication error with Code Dx occurs
+
 ##Code Dx Burp Extension 1.0.1 `7/29/16`
 
 What's different since v1.0.0
