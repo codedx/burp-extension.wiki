@@ -1,3 +1,11 @@
+## Code Dx Burp Extension 1.0.3 `2/3/2017`
+
+What's different since v1.0.2
+
+### Changes
+
+- Updated description and author information
+
 ## Code Dx Burp Extension 1.0.2 `10/12/2016`
 
 What's different since v1.0.1
@@ -6,7 +14,7 @@ What's different since v1.0.1
 
 - Added more details when a communication error with Code Dx occurs
 
-##Code Dx Burp Extension 1.0.1 `7/29/16`
+## Code Dx Burp Extension 1.0.1 `7/29/2016`
 
 What's different since v1.0.0
 
@@ -23,6 +31,6 @@ What's different since v1.0.0
 - Unregister the tab change listener when the extension is unloaded.
 - Fixed an issue where manually updating the project list would reset the selection to the initial value.
 
-##Code Dx Burp Extension 1.0.0 `Released 7/19/2016`
+## Code Dx Burp Extension 1.0.0 `Released 7/19/2016`
 
 Initial release
