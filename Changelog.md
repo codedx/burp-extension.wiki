@@ -1,3 +1,13 @@
+## Code Dx Burp Extension 1.1.0 `6/1/2018`
+
+### Additions
+
+* Added ability to select multiple URLs for uploading to Code Dx
+
+### Fixes
+
+* Fixed bug causing URLs not to show up on the target drop down
+
 ## Code Dx Burp Extension 1.0.3 `2/3/2017`
 
 What's different since v1.0.2
